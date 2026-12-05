@@ -1,0 +1,8 @@
+libcxx
+llvm-openmp
+ncurses
+readline
+libgfortran
+gunicorn
+libedit
+xz-gpl-tools
